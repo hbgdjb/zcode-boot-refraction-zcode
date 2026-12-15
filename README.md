@@ -179,3 +179,9 @@ node install.mjs
 安装器会复制到 `%USERPROFILE%\.dsh\plugins\zcode-boot-refraction\`、备份 `cordis.patch.yml`、关掉旧的粒子启动层，并只追加一次注册块；重启 DSH 生效。
 
 ZCode 桌面端不读这套 profile，所以那边仍然由 `ZCodeSplash.exe` 负责。
+
+---
+
+## 12. 许可
+
+[MIT](LICENSE) © 2026 hbgdjb

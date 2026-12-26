@@ -184,4 +184,4 @@ ZCode 桌面端不读这套 profile，所以那边仍然由 `ZCodeSplash.exe` �
 
 ## 12. 许可
 
-[MIT](LICENSE) © 2026 hbgdjb
+[MITNC-1.1 (MIT + No Capture License)](LICENSE) © 2026 hbgdjb
